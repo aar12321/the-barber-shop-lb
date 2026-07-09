@@ -1,0 +1,37 @@
+{
+  "business": "The Barber Shop LB",
+  "vertical": "barber",
+  "category": "Barbershop",
+  "city": "Long Beach CA",
+  "slug": "the-barber-shop-lb",
+  "art_direction": "Slate + teal modern cut; refined serif + clean body",
+  "theme_key": "slate-teal",
+  "layout_variant": 2,
+  "colors": {
+    "ink": "#1A2228",
+    "paper": "#F3F6F7",
+    "accent": "#1FA7A0",
+    "secondary": "#F0A202"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(562) 434-2227",
+    "address": "238 1/2 Cherry Ave, Long Beach CA 90802",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
